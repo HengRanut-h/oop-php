@@ -1,0 +1,6 @@
+1.ENCAPSULATION just normal opp;
+2.INHERITANCE = ENCAPSULATION + have impleament;
+ parent::__construct
+3.olymorphism (can using Method Overriding)
+4.ABSTRACTION 
+ABSTRACTION  Interfaces using (::function) cus static function ;
